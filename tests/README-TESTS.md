@@ -6,7 +6,7 @@ Everything here is fictional (the Lumen assistant, the Hartwell and Osei preprin
 ```powershell
 .\New-TestRuns.ps1            # run from this folder; builds .\runs\<scenario>\ and .\fixture-media\
 ```
-If PowerShell blocks scripts, do not change the policy: ask how your organisation allows scripts, or copy the fixture folders by hand (see the scenario table). Re-running deletes and rebuilds only `runs\` and `fixture-media\`.
+If PowerShell blocks scripts, do not change the policy: ask how your organisation allows scripts, or copy the fixture folders by hand (see the scenario table). The script never deletes or overwrites anything. If `runs\` or `fixture-media\` already exists it stops and changes nothing; to run it again, move or rename those two folders yourself first. It also refuses a `-TestsRoot` that is a drive root or a share root, or that does not contain `fixture\`, `variants\`, `answer-keys\` and `New-TestRuns.ps1`, and it checks that every file it writes is inside the two new output folders. It was rewritten on 2026-11-28 to remove all deletion; it was parsed but never executed after that change, so run it first on a scratch copy of `tests\`.
 
 ## Scenarios, what is planted, and the expected result
 | Run folder | Agent | Planted | Expected |

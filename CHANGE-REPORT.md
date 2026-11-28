@@ -44,3 +44,6 @@ v2 and v1 were left untouched. Nothing was installed, and nothing was copied int
 
 ## Still unverified
 Everything listed in `CHANGE-REPORT-v2.md` (Claude Code syntax questions, deny-rule path forms), plus: the tests ran in a simulated harness with no real media or transcription; `trend-researcher` was not tested; every platform number and label name must be verified by the user on the publishing day; the new rules come from research of mixed strength (`DESIGN-RATIONALE.md`).
+
+## Erratum, dated 2026-11-28 (appended; the account above is left as written)
+The Summary says the agents are also packaged alone in `agent-pack-v3-agents\`, "a sibling folder, not inside this pack". That folder was never part of this pack. It existed beside the source folder on the build machine only, and it is not included in `agent-pack-final-checked`; no agents-only package was made in the checked pass. Treat any reference to it as absent unless you were given that folder separately and have verified its own `CHECKSUMS.txt`. Further corrections made to v3 are in `CHANGE-REPORT-checked.md`.

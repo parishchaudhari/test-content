@@ -20,14 +20,14 @@ Default conventions the agents were written against. `<PROJECT_ROOT>` is the use
       footage\
         working\                   USER-made working copies; READ-ONLY for every agent
       analysis\                    footage-analyst: transcript.txt, transcript.json or .srt, takes.md, report.md; USER-saved after review: transcript-approved.txt
-      edit\                        video-editor: edl-v01.md, captions\, audio\, proxies\, renders\<name>-review-v01.<ext>, render-notes.md
+      edit\                        video-editor: edl-v01.md, captions\, audio\, proxies\, renders\<name>-review-v01.<ext>, render-notes.md; Producer-written improvised-claims-vNN.md (text added during editing, awaiting evidence review)
       qc\                          reviewers' reports (see below)
       export\                      export-packager: render copy, captions, thumbnail-brief.md, metadata.md, credits.md, manifest.md
 ```
 
 The user's footage manifest lives next to `status.md` as `footage-manifest.md`, not inside `footage\working\`.
 
-Originals live elsewhere (the user's own location). No agent is ever told where; none may look for it.
+Originals live elsewhere, in the user's own location. `D:\Footage Originals\` is the originals location you specified. You will populate it manually on your personal laptop. It was not created or accessed on the preparation computer, and this pack never creates, reads or lists it. The Producer gives no agent that location in a brief, but the agent files name it as a never-access path, so agents do see it. None may look for it. See `settings\NOTES.md` for what is enforced and what is not.
 
 ## Report filenames in `qc\`
 
@@ -36,7 +36,7 @@ First report in a series has no suffix; later ones are `-v2`, `-v3`. The highest
 | Series | Written by | Files |
 |---|---|---|
 | Research evidence | evidence-checker | `evidence-report-research.md`, `evidence-report-research-v2.md` ... |
-| Script evidence (script, hooks, on-screen text) | evidence-checker | `evidence-report-script.md`, `evidence-report-script-v2.md` ... |
+| Script evidence (script, hooks, on-screen text, and later caption or graphic text) | evidence-checker | `evidence-report-script.md`, `evidence-report-script-v2.md` ... |
 | Metadata evidence (export metadata and credits) | evidence-checker | `evidence-report-metadata.md`, `evidence-report-metadata-v2.md` ... |
 | Script review | script-editor | `script-review.md`, `script-review-v2.md` ... |
 | Quality | quality-checker | `quality-report.md`, `quality-report-v2.md` ... |

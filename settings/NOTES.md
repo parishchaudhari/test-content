@@ -39,3 +39,18 @@ If the project's real originals location differs from the example, use the real 
 
 ## Sandbox (optional, not usable on native Windows)
 Snippet-level facts, verify: `sandbox.enabled` (default off), `sandbox.failIfUnavailable`, `sandbox.filesystem.allowWrite` / `denyWrite` (denyWrite wins). A Windows user would need WSL2 to use it. This bundle does not include sandbox settings.
+
+## Enforced, workflow rule, or untested (added 2026-11-28; text only, no rule or syntax changed)
+No sentence in this pack means that a single control prevents every possible write. Read each control by its status:
+
+| Control | What it is | Status |
+|---|---|---|
+| Deny rules in `settings.example.json` (Edit and Write on `footage/working`; Read, Edit and Write on the originals path) | Tool-level permission rules for Claude's file tools | If merged, and only if the syntax matches the installed version, they apply to the file tools in the session that loads the settings. Syntax unverified. Never tested by the user. Not tested in a subagent. No effect on shell commands. |
+| The `tools:` line of each agent | A list of tool names | Meant to limit which tools an agent can call (unverified for the installed version). Says nothing about folders. Four agents list `Bash`, which can write wherever the user account can. |
+| "Write only to `qc/`", "never touch `footage/working`", "never look for the originals", "never overwrite" in agent text | Written instructions | Workflow rules. Nothing enforces them, and they can fail. |
+| Read-only file attributes or OS permissions on `footage\working` | Not set up by this pack | Not part of the pack. The user may add them. Untested. |
+| SHA256 hashes, the footage manifest and the hash lines in reports | Detect that a file differs from a recorded hash | They detect after the fact and cannot prevent a write. A hash line binds a pass to file contents only if the Producer recomputes it; no script enforces that. |
+| The bare `WebFetch` allow rule | An example | Allows any domain, and fetched pages are untrusted input. Consider domain-scoped rules (syntax unverified). |
+| `D:\Footage Originals\` | The originals location the user specified; the user populates it manually on their personal laptop | This pack never creates, reads or lists it, and it was not created or accessed on the preparation computer. The path appears in nine agent files and in the example deny rules. Confirm the real location (INSTALL step 6). |
+
+What would verify the unverified rows: the permissions page of the documentation for the installed Claude Code version, plus the throwaway tests in `INSTALL.md` step 11, including one made from a subagent.

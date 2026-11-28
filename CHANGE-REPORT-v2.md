@@ -40,3 +40,17 @@ All ten are byte-identical to v1 (and so to the drafts). No agent file was chang
 
 ## Still unverified (unchanged from v1)
 Windows absolute-path form in deny rules; whether `Edit` rules cover `Write`; whether `Read` denies reach shell commands; `$ARGUMENTS`; skill and command merging; bare `WebSearch` allow syntax; PowerShell rule syntax; whether subagents can start subagents; stages 7 to 10 only walked through on paper; compatibility with the existing four agents.
+
+## Erratum, dated 2026-11-28 (appended; the account above is left as written)
+
+Scope. The account above was written on 2026-11-27 about the `agent-pack-final` (v1) folder on the build machine. It was never an examination of any copy you received elsewhere. On 2026-11-28 it was re-checked by read-only file hashing. Four corrections to its scope and wording follow.
+
+1. **Checklist and templates: accurate for the build machine, but "not corrupted" went further than the evidence.** The build-machine files were identical in v1 and v2, and `templates\status.md` and `templates\topic.md` contain no `script.json`. The v1 `CHECKLIST.md` has 11 open items, as stated. SHA256 (v1 and v2 alike):
+   - `CHECKLIST.md` `58021925f591d1a530ae0d0eb77b9781f7e376255a0a19bbb5b9cdd61e954656`
+   - `templates\status.md` `c616eadb359064b49c7d485dfba106e27ede6f48b85330e0942e7ca0a4147a92`
+   - `templates\topic.md` `e78d7f359c0332b0dd23d3eb1ad582460ab6a2bb06a9016d7673060a79d06939`
+   The sentence saying that a copy showing different content "is damaged" is a conclusion about a copy this report never saw. A different hash shows only that a copy differs; it does not show when or why, and it does not explain why a copy you received appeared to need restoring. Compare any copy with `CHECKSUMS.txt` of v1 and v2.
+2. **"Human gates ... are consistent across the README, playbook, skill and agents" (under "Checked, no defect found") was overstated.** "Nothing uploads" was consistent. The human gates were too, but the rule for evidence review of on-screen text was not: the README required it at step 6 unconditionally, while the playbook (stage 4) and `/produce` required it only if an on-screen item had no claim ID. That conflict was already present in v1 and v2. It is corrected in `agent-pack-final-checked` (see its `CHANGE-REPORT-checked.md`).
+3. **The only machine path is the placeholder `D:\Footage Originals\` in the agent "never access" rules** is accurate, but it conflicts with the statement in `FOLDER-LAYOUT.md` that no agent is told where the originals are: the agent files themselves name that path. Corrected in the checked copy. The folder is the user's own, populated manually; this pack has never created it.
+4. **Heading and first line.** The heading calls this file `CHANGE-REPORT.md`; the file is `CHANGE-REPORT-v2.md`. The "(Historical: ...)" line at the top was added during v3, not on 2026-11-27.
+5. **"Placeholder" was the wrong word for `D:\Footage Originals\`.** It is the originals location you specified. You will populate it manually on your personal laptop; this pack never creates, reads or lists it. "No personal absolute paths" in the "Checked, no defect found" list above means no path belonging to the preparation computer; it does not mean there is no absolute path, because the agent files, `settings\settings.example.json` and several documents name `D:\Footage Originals\`.

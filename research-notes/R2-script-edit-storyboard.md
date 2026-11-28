@@ -1,32 +1,34 @@
 # R2: How humans script, edit and storyboard explainer video
 
-Date seen for all sources: 2026-11-27. 14 searches run; 20 pages fetched and read; the rest are snippet-only and marked so. Honest headline: there is strong first-party material on retention metrics, AI disclosure, fair use and music licensing. First-party material on hooks, safe zones and TikTok is thin or missing. Script-editing craft comes from screenwriting and journalism practitioners, not video-explainer teams.
+Date seen for all sources: 2026-11-27. 14 searches run; 20 pages fetched through the fetch tool (extracts, not full-text reads; see the correction below); the rest are snippet-only and marked so. Honest headline: there is strong first-party material on retention metrics, AI disclosure, fair use and music licensing. First-party material on hooks, safe zones and TikTok is thin or missing. Script-editing craft comes from screenwriting and journalism practitioners, not video-explainer teams.
+
+> **Correction dated 2026-11-28.** The 2026-11-27 research below is unchanged; only the status wording was corrected. The status `READ IN FULL` overstated what this package can show. The fetch tool returned a model-written extract, and this package holds only URLs and labels, not page text. How much of each page was read cannot be established from this package, so every former `READ IN FULL` is now `EXTRACT (was "READ IN FULL")`: an extract was reviewed, and a full-text read is **not verified from this package**. Rows labelled snippet, blocked, failed or not read are unchanged.
 
 ## 1. Sources
 
 | # | URL | Publisher | What it is | Status |
 |---|---|---|---|---|
-| 1 | support.google.com/youtube/answer/9314415 | YouTube Help | Audience retention report: intro, dips, spikes | READ IN FULL |
-| 2 | support.google.com/youtube/answer/14328491 | YouTube Help | Altered/synthetic content disclosure | READ IN FULL |
-| 3 | support.google.com/youtube/answer/9783148 | YouTube Help | Fair use on YouTube | READ IN FULL |
-| 4 | copyright.gov/fair-use/ | US Copyright Office | Four factors, no safe percentage | READ IN FULL |
-| 5 | creativecommons.org/share-your-work/cclicenses/ | Creative Commons | Six licences, BY/SA/NC/ND | READ IN FULL |
-| 6 | nngroup.com/articles/how-users-read-on-the-web/ | Nielsen Norman Group (1997) | Web-reading study; plain, scannable, one idea per paragraph | READ IN FULL (written web, applies only by analogy) |
+| 1 | support.google.com/youtube/answer/9314415 | YouTube Help | Audience retention report: intro, dips, spikes | EXTRACT (was "READ IN FULL") |
+| 2 | support.google.com/youtube/answer/14328491 | YouTube Help | Altered/synthetic content disclosure | EXTRACT (was "READ IN FULL") |
+| 3 | support.google.com/youtube/answer/9783148 | YouTube Help | Fair use on YouTube | EXTRACT (was "READ IN FULL") |
+| 4 | copyright.gov/fair-use/ | US Copyright Office | Four factors, no safe percentage | EXTRACT (was "READ IN FULL") |
+| 5 | creativecommons.org/share-your-work/cclicenses/ | Creative Commons | Six licences, BY/SA/NC/ND | EXTRACT (was "READ IN FULL") |
+| 6 | nngroup.com/articles/how-users-read-on-the-web/ | Nielsen Norman Group (1997) | Web-reading study; plain, scannable, one idea per paragraph | EXTRACT (was "READ IN FULL") (written web, applies only by analogy) |
 | 7 | npr.org/2023/02/17/1156597697/... | NPR | Life Kit host on scripting for voice | SNIPPET ONLY (fetch timed out twice) |
-| 8 | poynter.org/?p=412805 | Poynter, from Dan Grech's Writing for the Ear (2016) | Short sentences, "mouth edit" | READ IN FULL |
-| 9 | theelearningcoach.com/.../the-art-of-writing-great-voice-over-scripts/ | Connie Malamed | Voice-over script rules (eLearning, undated) | READ IN FULL |
-| 10 | nofilmschool.com/how-to-give-notes-on-a-script | No Film School (Sep 2024) | Structure of script notes | READ IN FULL |
-| 11 | audreyknox.substack.com/p/how-to-give-script-feedback-that | Audrey Knox (Dec 2024) | Prioritised, goal-aware feedback | READ IN FULL |
-| 12 | healthjournalism.org/blog/2016/11/fact-checking-101-... | AHCJ (Borel, 2016) | Fact-check process, source hierarchy | READ IN FULL |
-| 13 | theconversation.com/...-117047 | The Conversation (Sumner and Adams, 2019) | Matching verbs to study design | READ IN FULL |
-| 14 | uwaterloo.ca/.../analogies-and-models-part-1 | Univ. of Waterloo (Stone, 2017) | Analogies break; teach the limits | READ IN FULL |
-| 15 | epidemicsound.com/blog/how-to-hook-your-viewers/ | Epidemic Sound (2018) | Hook techniques | READ IN FULL (marketing blog; 15s and 9s claims are folklore-grade) |
-| 16 | videomaker.com/article/c05/18826-... | Videomaker (undated) | First 10 seconds | READ IN FULL |
-| 17 | studiobinder.com/blog/shot-list-vs-storyboard/ | StudioBinder (Dec 2024) | Shot list vs storyboard | READ IN FULL |
-| 18 | studiobinder.com/blog/what-is-a-storyboard/ | StudioBinder (Mar 2026) | Storyboard panels, thumbnail boards | READ IN FULL |
-| 19 | techsmith.com/blog/shot-list/ | TechSmith (Aug 2025) | Shot list columns, screen recordings, B-roll | READ IN FULL |
-| 20 | adorama.com/alc/?p=116022 | Adorama (Jul 2026) | Solo creator filming | READ IN FULL |
-| 21 | creators.instagram.com/blog/best-practices-for-creators/ | Instagram | Best-practices announcement | READ IN FULL (no hook or length numbers) |
+| 8 | poynter.org/?p=412805 | Poynter, from Dan Grech's Writing for the Ear (2016) | Short sentences, "mouth edit" | EXTRACT (was "READ IN FULL") |
+| 9 | theelearningcoach.com/.../the-art-of-writing-great-voice-over-scripts/ | Connie Malamed | Voice-over script rules (eLearning, undated) | EXTRACT (was "READ IN FULL") |
+| 10 | nofilmschool.com/how-to-give-notes-on-a-script | No Film School (Sep 2024) | Structure of script notes | EXTRACT (was "READ IN FULL") |
+| 11 | audreyknox.substack.com/p/how-to-give-script-feedback-that | Audrey Knox (Dec 2024) | Prioritised, goal-aware feedback | EXTRACT (was "READ IN FULL") |
+| 12 | healthjournalism.org/blog/2016/11/fact-checking-101-... | AHCJ (Borel, 2016) | Fact-check process, source hierarchy | EXTRACT (was "READ IN FULL") |
+| 13 | theconversation.com/...-117047 | The Conversation (Sumner and Adams, 2019) | Matching verbs to study design | EXTRACT (was "READ IN FULL") |
+| 14 | uwaterloo.ca/.../analogies-and-models-part-1 | Univ. of Waterloo (Stone, 2017) | Analogies break; teach the limits | EXTRACT (was "READ IN FULL") |
+| 15 | epidemicsound.com/blog/how-to-hook-your-viewers/ | Epidemic Sound (2018) | Hook techniques | EXTRACT (was "READ IN FULL") (marketing blog; 15s and 9s claims are folklore-grade) |
+| 16 | videomaker.com/article/c05/18826-... | Videomaker (undated) | First 10 seconds | EXTRACT (was "READ IN FULL") |
+| 17 | studiobinder.com/blog/shot-list-vs-storyboard/ | StudioBinder (Dec 2024) | Shot list vs storyboard | EXTRACT (was "READ IN FULL") |
+| 18 | studiobinder.com/blog/what-is-a-storyboard/ | StudioBinder (Mar 2026) | Storyboard panels, thumbnail boards | EXTRACT (was "READ IN FULL") |
+| 19 | techsmith.com/blog/shot-list/ | TechSmith (Aug 2025) | Shot list columns, screen recordings, B-roll | EXTRACT (was "READ IN FULL") |
+| 20 | adorama.com/alc/?p=116022 | Adorama (Jul 2026) | Solo creator filming | EXTRACT (was "READ IN FULL") |
+| 21 | creators.instagram.com/blog/best-practices-for-creators/ | Instagram | Best-practices announcement | EXTRACT (was "READ IN FULL") (no hook or length numbers) |
 | 22 | facebook.com/business/help/980593475366490/ | Meta | Safe zone, ads | SNIPPET ONLY (fetch returned title only; ads-only, not organic) |
 | 23 | services.google.com/fh/files/misc/universalsafezones-youtube.pdf | Google | Universal safe zones | SNIPPET ONLY (PDF unreadable; figures via vendor pages) |
 | 24 | descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-... | Descript | Curiosity gap, closing loops | SNIPPET ONLY (403) |

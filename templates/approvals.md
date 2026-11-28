@@ -2,7 +2,7 @@
 
 Every approval comes from the user, in their own words, and names the exact file and version. The Producer records it here and as a line in `status.md`. Never record an approval the user did not give.
 
-| date | approval | exact file and version | hash (if taken) | user's words / notes |
+| date | approval | exact file and version | hash (required for script, storyboard, transcript and render) | user's words / notes |
 |---|---|---|---|---|
 | | topic chosen | topics\<date>-candidates-vN.md, candidate # | | |
 | | script approved | script\vN\ | | |
@@ -12,8 +12,8 @@ Every approval comes from the user, in their own words, and names the exact file
 | | export approved | export\ | | |
 | | uploaded by user | (platform, date; recorded by the user) | | |
 
-Hash line for a script version (PowerShell), if you want a pass tied to file contents:
+Hash lines (required for every file a gate reads; paste them into the reviewer's brief and record them here):
 
 ```powershell
-Get-FileHash -Algorithm SHA256 "<PROJECT_ROOT>\reels\<video-id>\script\vN\script.json", "<PROJECT_ROOT>\reels\<video-id>\script\vN\script.txt"
+Get-FileHash -Algorithm SHA256 "<PROJECT_ROOT>\reels\<video-id>\script\vN\script.json", "<PROJECT_ROOT>\reels\<video-id>\script\vN\script.txt", "<PROJECT_ROOT>\reels\<video-id>\script\vN\facts.md", "<PROJECT_ROOT>\reels\<video-id>\script\vN\hooks.md"
 ```

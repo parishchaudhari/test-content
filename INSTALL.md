@@ -56,11 +56,29 @@ Present the differences to the user as a short table per pair, with your recomme
 New agents: `research-analyst`, `script-editor`, `footage-analyst`, `video-editor`, `quality-checker`, `export-packager`.
 1. Ask the user whether the agents go in the project (`<PROJECT_ROOT>\.claude\agents\`, recommended) or the user-level folder.
 2. If a file of the same name exists there, stop and ask (a collision); never overwrite.
-3. Copy the six files unchanged.
-4. If step 1 showed you have only `PowerShell` and no `Bash`, tell the user that `footage-analyst`, `video-editor`, `quality-checker` and `export-packager` list `Bash` in `tools`; ask whether to change `Bash` to `PowerShell` in those four frontmatter lines. Edit only on approval, and only that word, and note it in `_pack-backup\CHANGES.txt`. Warn the user that the agent text gives POSIX examples (for example a `cp -n` no-clobber copy in `export-packager`); with `PowerShell` the agent must use an equivalent no-clobber command, so tell the Producer which one to expect.
+3. Copy the six files unchanged, one file at a time, with the no-overwrite copy in "No-overwrite copying" below. A collision stops the step.
+4. If step 1 showed you have only `PowerShell` and no `Bash`, tell the user that `footage-analyst`, `video-editor`, `quality-checker` and `export-packager` list `Bash` in `tools`; ask whether to change `Bash` to `PowerShell` in those four frontmatter lines. Edit only on approval, and only that word, and note it in `_pack-backup\CHANGES.txt`. Warn the user that `export-packager` gives both shells' no-overwrite commands (see "No-overwrite copying" below), and tell the Producer to expect the PowerShell form on a PowerShell-only machine.
 
 **Verify:** the six files exist in the target folder, byte-identical to the bundle (compare `Get-FileHash` values against `CHECKSUMS.txt`) except any approved `Bash` swap.
 **STOP and ask the user** if anything differs unexpectedly.
+
+### No-overwrite copying
+This applies to every copy this runbook asks for (the six agents, templates, tools, backups) and to the render copy that `export-packager` makes. A separate `Test-Path` or `test -e` check is **not** enough on its own, because a file can appear between the check and the copy. Use an operation that refuses to overwrite, and stop on any failure. Never retry with an overwrite.
+- **PowerShell, one file.** Use full paths, because the .NET call resolves a relative path against the process working directory and not PowerShell's current location:
+```powershell
+$source      = (Resolve-Path -LiteralPath '<source file>').Path
+$destination = Join-Path (Resolve-Path -LiteralPath '<destination folder>').Path '<file name>'
+try { [IO.File]::Copy($source, $destination, $false) }
+catch { throw "STOP: not copied (a destination that already exists is a collision): $($_.Exception.Message)" }
+```
+  `[IO.File]::Copy(..., $false)` raises an error when the destination exists and leaves that file untouched. This was tested on 2026-11-28 in Windows PowerShell 5.1 (a collision raised "already exists" and the existing file kept its content); it was not tested in other PowerShell versions. On a collision, stop, report the destination path and ask. For several files, copy them one at a time with this call; if one collides, stop and list what was and was not copied. Do not use `Copy-Item -Force`, `Move-Item`, a recursive merge or redirection into an existing path.
+- **Bash, one file** (Git Bash, WSL, macOS, Linux): `cp -n` skips an existing destination, but whether it exits non-zero when it skips depends on the coreutils version (unverified), and `-n` alone is not shown to be free of races. So use:
+```bash
+if [ -e "$destination" ]; then echo "STOP: destination exists"; else cp -n -- "$source" "$destination"; fi
+```
+  then compare `sha256sum` of source and destination; a different hash means the destination is not your copy: stop. Prefer the PowerShell form when PowerShell is available.
+- **ffmpeg output:** pass `-n` (never overwrite) and use a new version name every run.
+- **The agent `Write` tool** overwrites silently and has no no-overwrite option. For files written with `Write` the rule is a workflow rule: Glob first, write only a new version name, and report a collision. Nothing enforces it; the Producer lists the folder before and after a run.
 
 ## Step 5. Merge the four existing agents (after the user's decisions)
 For each of the four, apply only the user's decision from step 3:
@@ -122,7 +140,7 @@ No media, no web calls, no footage.
 ## Step 11. Test the deny rules
 Only after step 8 is merged. Use a throwaway folder, never real footage.
 1. Create `<PROJECT_ROOT>\reels\_pilot-test\footage\working\` (empty) with the user's agreement.
-2. Attempt, with your own `Write` tool, to create `reels\_pilot-test\footage\working\deny-test.txt`. Expected: blocked by the deny rule. Report the exact result.
+2. Attempt, with your own `Write` tool, to create `reels\_pilot-test\footage\working\deny-test.txt`. Expected: blocked by the deny rule. Report the exact result. This tests the main session only. Whether a subagent is bound by the same permission rules is unverified; to verify it, ask the user to run a throwaway subagent test in this folder, and record "untested" until then. The agent files' own rules do not count as evidence.
 3. Do **not** attempt to read, list or write the real originals location. Instead tell the user how to test it themselves with a harmless file in a dummy folder of the same pattern, or accept that the originals rule is untested.
 4. Tell the user that a shell write was not tested and could succeed (see `settings\NOTES.md`).
 5. If step 2 was **not** blocked, report it plainly, show the pattern forms to try (listed in `settings\NOTES.md`), and do not proceed to a real run until the user decides.

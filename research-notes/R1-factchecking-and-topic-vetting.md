@@ -2,25 +2,27 @@
 
 Prepared 2026-11-27. Paraphrased throughout. Strength notes are honest: most "READ" pages were processed through a fetch tool that returns a model-made summary of the page, so treat them as faithful-but-second-hand extracts, not verbatim reads.
 
+> **Correction dated 2026-11-28.** The 2026-11-27 research below is unchanged; only the status wording was corrected. The status `READ IN FULL` overstated what this package can show. The fetch tool returned a model-written extract, and this package holds only URLs and labels, not page text. How much of each page was read cannot be established from this package, so every former `READ IN FULL` is now `EXTRACT (was "READ IN FULL")`: an extract was reviewed, and a full-text read is **not verified from this package**. Rows labelled snippet, blocked, failed or not read are unchanged.
+
 ## 1. Sources
 
 | # | URL | Publisher | What it is | Status | Seen |
 |---|---|---|---|---|---|
-| 1 | https://ifcncodeofprinciples.poynter.org/the-commitments | IFCN / Poynter | The 5 principles fact-checkers are assessed against | READ IN FULL | 2026-11-27 |
-| 2 | https://hapgood.us/sift/ | Mike Caulfield | Short post defining SIFT (Stop, Investigate, Find better coverage, Trace) | READ IN FULL | 2026-11-27 |
-| 3 | https://fullfact.org/how-we-fact-check/ | Full Fact | Own description of its step-by-step process | READ IN FULL | 2026-11-27 |
-| 4 | https://fullfact.org/blog/2025/apr/how-does-the-full-fact-team-choose-what-to-fact-check/ | Full Fact | Claim-selection criteria and trade-offs | READ IN FULL | 2026-11-27 |
-| 5 | https://www.normaltech.ai/p/eighteen-pitfalls-to-beware-of-in | Kapoor and Narayanan (AI Snake Oil / Normal Tech) | 18 pitfalls in AI journalism, from 50+ stories | READ IN FULL (the per-pitfall "advice" lines were partly inferred by the fetch tool) | 2026-11-27 |
-| 6 | https://spectrum.ieee.org/learn-the-red-flags-of-overhyped-ai-claims | IEEE Spectrum | Expert red flags for overhyped AI claims | READ IN FULL | 2026-11-27 |
-| 7 | https://www.cjr.org/analysis/how-to-report-better-on-artificial-intelligence.php | Columbia Journalism Review | Advice for reporters on vetting AI stories and vendor claims | READ IN FULL | 2026-11-27 |
+| 1 | https://ifcncodeofprinciples.poynter.org/the-commitments | IFCN / Poynter | The 5 principles fact-checkers are assessed against | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 2 | https://hapgood.us/sift/ | Mike Caulfield | Short post defining SIFT (Stop, Investigate, Find better coverage, Trace) | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 3 | https://fullfact.org/how-we-fact-check/ | Full Fact | Own description of its step-by-step process | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 4 | https://fullfact.org/blog/2025/apr/how-does-the-full-fact-team-choose-what-to-fact-check/ | Full Fact | Claim-selection criteria and trade-offs | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 5 | https://www.normaltech.ai/p/eighteen-pitfalls-to-beware-of-in | Kapoor and Narayanan (AI Snake Oil / Normal Tech) | 18 pitfalls in AI journalism, from 50+ stories | EXTRACT (was "READ IN FULL") (the per-pitfall "advice" lines were partly inferred by the fetch tool) | 2026-11-27 |
+| 6 | https://spectrum.ieee.org/learn-the-red-flags-of-overhyped-ai-claims | IEEE Spectrum | Expert red flags for overhyped AI claims | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 7 | https://www.cjr.org/analysis/how-to-report-better-on-artificial-intelligence.php | Columbia Journalism Review | Advice for reporters on vetting AI stories and vendor claims | EXTRACT (was "READ IN FULL") | 2026-11-27 |
 | 8 | https://arxiv.org/html/2407.12220v2 | arXiv (academic preprint) | Taxonomy of 44 questionable ML-evaluation practices | EXTRACT (first ~100k of ~209k characters) | 2026-11-27 |
-| 9 | https://www.theregister.com/2025/11/07/measuring_ai_models_hampered_by/ | The Register | Trade-press report on an Oxford-led review of 445 LLM benchmarks (secondary, not the paper) | READ IN FULL | 2026-11-27 |
-| 10 | https://reutersinstitute.politics.ox.ac.uk/news/how-news-coverage-often-uncritical-helps-build-ai-hype | Reuters Institute (Oxford) | Research roundup on uncritical AI coverage (recommendations are the tool's inference) | READ IN FULL | 2026-11-27 |
-| 11 | https://www.poynter.org/educators-students/2017/heres-what-you-should-consider-before-using-a-fact-check-rating-system/ | Poynter | Pros and cons of verdict rating systems | READ IN FULL | 2026-11-27 |
-| 12 | https://www.poynter.org/fact-checking/2019/from-pants-on-fire-to-pinocchio-all-the-ways-that-fact-checkers-rate-claims/ | Poynter | Roundup of rating-scale formats | READ IN FULL (says nothing about unverifiable or outdated categories) | 2026-11-27 |
-| 13 | https://www.niemanlab.org/2025/12/a-tech-company-will-claim-to-have-achieved-agi-the-news-media-wont-be-ready/ | Nieman Lab | 2026 prediction piece: how to treat AGI and benchmark claims | READ IN FULL (opinion/prediction, not a method) | 2026-11-27 |
-| 14 | https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/ | Nieman Lab (reporting on Tow Center study) | 1,600-query test of AI search citation accuracy; early-2025 snapshot | READ IN FULL (secondary) | 2026-11-27 |
-| 15 | https://firstdraftnews.org/latest/verifying-online-information-the-absolute-essentials/ | First Draft | Five pillars of verification and working rules | READ IN FULL | 2026-11-27 |
+| 9 | https://www.theregister.com/2025/11/07/measuring_ai_models_hampered_by/ | The Register | Trade-press report on an Oxford-led review of 445 LLM benchmarks (secondary, not the paper) | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 10 | https://reutersinstitute.politics.ox.ac.uk/news/how-news-coverage-often-uncritical-helps-build-ai-hype | Reuters Institute (Oxford) | Research roundup on uncritical AI coverage (recommendations are the tool's inference) | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 11 | https://www.poynter.org/educators-students/2017/heres-what-you-should-consider-before-using-a-fact-check-rating-system/ | Poynter | Pros and cons of verdict rating systems | EXTRACT (was "READ IN FULL") | 2026-11-27 |
+| 12 | https://www.poynter.org/fact-checking/2019/from-pants-on-fire-to-pinocchio-all-the-ways-that-fact-checkers-rate-claims/ | Poynter | Roundup of rating-scale formats | EXTRACT (was "READ IN FULL") (says nothing about unverifiable or outdated categories) | 2026-11-27 |
+| 13 | https://www.niemanlab.org/2025/12/a-tech-company-will-claim-to-have-achieved-agi-the-news-media-wont-be-ready/ | Nieman Lab | 2026 prediction piece: how to treat AGI and benchmark claims | EXTRACT (was "READ IN FULL") (opinion/prediction, not a method) | 2026-11-27 |
+| 14 | https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/ | Nieman Lab (reporting on Tow Center study) | 1,600-query test of AI search citation accuracy; early-2025 snapshot | EXTRACT (was "READ IN FULL") (secondary) | 2026-11-27 |
+| 15 | https://firstdraftnews.org/latest/verifying-online-information-the-absolute-essentials/ | First Draft | Five pillars of verification and working rules | EXTRACT (was "READ IN FULL") | 2026-11-27 |
 | 16 | https://purl.stanford.edu/yk133ht8603 | Stanford (Wineburg and McGrew) | Lateral-reading study: fact-checkers vs historians vs students | SNIPPET ONLY (abstract page; sample of 45 comes from a search summary) | 2026-11-27 |
 | 17 | healthjournalism.org, theopennotebook.com and NASW preprint-coverage guides (via search) | AHCJ / Open Notebook / NASW | Guidance on covering unreviewed preprints. Fetch of Open Notebook returned 403 | SNIPPET ONLY | 2026-11-27 |
 | 18 | Purdue OWL and pressbooks "newsworthiness" pages (via search) | Purdue / open textbook | Standard news values list | SNIPPET ONLY | 2026-11-27 |
