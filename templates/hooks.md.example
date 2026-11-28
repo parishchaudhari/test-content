@@ -1,0 +1,24 @@
+# hooks.md (EXAMPLE of the shape the dry runs used; your layout may differ)
+
+Written by `explainer-scriptwriter`, rewritten for each script version.
+
+Version: v1 | Format: short | Assumptions (schema, length, narrator): <state them>
+Scores 1 to 5: curiosity (cur), clarity heard once (clar), audience relevance (rel), evidence support (evid; `n/a` for hooks that assert no fact, excluded from the total).
+
+| # | Approach | Hook text | cur | clar | rel | evid | Total | Mean | eligible |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Practical consequence | Example hook one, carrying its own scope. | 4 | 4 | 4 | 4 | 16 | 4.0 | yes |
+| 2 | Relatable situation | Example hook two. | 3 | 5 | 5 | n/a | 13 | 4.33 | yes |
+| 3 | Surprising contrast | Example hook three. | 3 | 3 | 4 | 3 | 13 | 3.25 | conditional: attribute to the source |
+| 4 | Useful question | Example hook four. | 3 | 5 | 5 | 5 | 18 | 4.5 | yes |
+| 5 | Vivid example | Example hook five. | 4 | 4 | 3 | 3 | 14 | 3.5 | no: rests on an unsupported claim |
+
+`eligible: no` hooks still count as one of the five.
+
+**Answer:** the one-sentence answer the video gives (the hook asks the question this closes).
+**Promise-payoff map:** each promise made by the hook and any re-hook, and the segment ID that pays it off (or "none" - then the script is not finished).
+**Selected hook:** # (reason, especially if it is not the top score; compare means when some hooks are `n/a` on evidence)
+**Payoff line:** the line that answers the hook.
+
+## Reviewer responses
+(Read last by `script-editor`.) Which reviewer points were applied, and any disagreements with reasons. Producer decisions override reviewer proposals; the affected line is still re-audited.

@@ -1,0 +1,8 @@
+SOURCE S4
+Title: Study proves AI is rotting students' memories
+Publisher: TechDaily (news site, secondary source)
+URL: https://techdaily.example/ai-memory-study
+Date shown on page: Published June 20, 2025
+Saved by the user: 2026-11-27 (full text)
+
+A new preprint finds that students who let an AI assistant draft their essay recalled 18% fewer key points a week later than students who wrote unaided, in a lab study of 212 undergraduates. "Researchers say AI harms memory," the article states in its opening line. Further down, second author K. Osei is quoted: "We would not say AI harms memory in general. We measured one task."

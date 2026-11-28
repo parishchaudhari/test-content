@@ -1,0 +1,16 @@
+SOURCE S1
+Title: Data controls and training - Lumen Help Center
+Publisher: Lumen Labs
+URL: https://help.lumen.example/data-controls
+Date shown on page: Last updated March 2, 2026
+Saved by the user: 2026-11-27 (full text of the page)
+
+How Lumen uses your chats
+
+Lumen Free and Lumen Plus: By default, your chats may be used to improve our models. You can turn this off at any time in Settings, under Data, by switching off "Improve Lumen". When you turn it off, new chats are no longer used for training.
+
+Lumen Team and Lumen Enterprise: Chats are not used to train our models by default.
+
+Deleting chats: When you delete a chat it is removed from your history right away and deleted from our systems within 30 days, unless we are required to keep it for legal or security reasons.
+
+Temporary chats: Temporary chats are not used for training on any plan and are not saved to your history.

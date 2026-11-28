@@ -1,0 +1,10 @@
+SOURCE S3
+Title: Introducing Lumen 3
+Publisher: Lumen Labs (vendor blog)
+URL: https://blog.lumen.example/lumen-3
+Date shown on page: Published September 10, 2026
+Saved by the user: 2026-11-27 (full text)
+
+Lumen 3 reaches 91.4% on BenchMark-X, a new state of the art.[2] Lumen 3 is available on Lumen Plus and above.
+
+[2] Lumen 3 result is best of five attempts with a tuned prompt. Comparison models were run once with their default prompt.

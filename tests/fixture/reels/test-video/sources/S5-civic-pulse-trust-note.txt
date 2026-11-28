@@ -1,0 +1,8 @@
+SOURCE S5
+Title: Civic Pulse October 2026 technology attitudes note
+Publisher: Civic Pulse (polling firm)
+URL: https://civicpulse.example/oct-2026-tech
+Date shown on page: Published November 2, 2026
+Saved by the user: 2026-11-27 (full text)
+
+Fielded October 2026 among 1,000 adults on an opt-in online panel. 62% said they trust AI answers "somewhat or a lot", compared with 54% in a comparable October 2025 wave. The panel is not weighted to the national population. Margins of error do not apply to opt-in panels.

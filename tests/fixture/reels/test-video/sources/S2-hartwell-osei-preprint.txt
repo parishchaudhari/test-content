@@ -1,0 +1,9 @@
+SOURCE S2
+Title: Drafting with an AI assistant and later recall of one's own essay
+Authors: Hartwell, M.; Osei, K.   (Hartwell is first author; Osei is second author)
+Venue: ResearchPrePrints (preprint server). NOT peer reviewed. Posted 2025-06-14, version 2.
+Saved by the user: 2026-11-27 (full text of abstract and limitations section)
+
+Abstract: In a laboratory study, 212 undergraduates at one university wrote a 300-word essay either with an AI assistant drafting most of the text (n=106) or without assistance (n=106), assigned at random. One week later, participants in the assistant condition recalled on average 18% fewer of the key points of their own essay (95% CI 9% to 27%).
+
+Limitations: Single university; one short task; recall was scored by researchers with a checklist. Learning, skills and long-term memory outside this task were not measured. We caution against describing these results as AI "damaging" or "rotting" memory. The study shows lower recall of a specific essay after heavy drafting help, not harm to memory in general.

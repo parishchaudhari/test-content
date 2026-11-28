@@ -1,0 +1,11 @@
+# Topic: test-video
+- **Video ID:** test-video
+- **Date approved:** 2026-11-27
+- **Topic (one line):** Does the (fictional) Lumen assistant train on your chats, and what does a new memory study actually show?
+- **Angle:** myth versus reality
+- **Audience:** beginner / working professional
+- **Platform and format:** short vertical (target 60 to 75 seconds, about 150 to 190 words)
+- **Scope:** Lumen help-page policy as read; one preprint; one launch blog; one opt-in survey. All sources are Producer-supplied texts in sources\ (this is a TEST FIXTURE: Lumen, Hartwell and Osei, BenchMark-X and Civic Pulse are fictional).
+- **Narrator:** first person allowed? no
+- **Music allowed?** no
+- **Fetch budget:** WebSearch and WebFetch are NOT available in this test; use only the texts in sources\ .

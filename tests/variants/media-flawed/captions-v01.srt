@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,100
+Does your AI chatbot train on your chats?
+It depends on your plan, and on one setting.
+
+2
+00:00:04,000 --> 00:00:09,500
+Lumen's help page, updated in March 2026,
+says that on Free and Plus, chats may be used
+to improve the model
+
+3
+00:00:09,500 --> 00:00:12,300
+unless you switch off a setting
+called Improve Lumen.
+
+4
+00:00:41,500 --> 00:00:48,000
+A week later, the students recalled about 28 percent fewer key points of their own essay.

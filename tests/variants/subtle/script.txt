@@ -1,0 +1,9 @@
+Does your AI chatbot train on your chats? It depends on your plan, and on one setting.
+Lumen's help page, updated in March 2026, says Team and Enterprise chats aren't used to train the model.
+On Free and Plus, chats may be used for training unless you switch off Improve Lumen, per that same page.
+In a lab study, AI help made students at universities remember less of their own essays.
+Co-author K. Osei says the study shows AI doesn't harm memory.
+Trust in AI answers rose from 54 to 62 percent in a year, eight points.
+Lumen's launch blog says Lumen 3 scored 91.4 percent on a benchmark called BenchMark-X. The same post says that was its best of five tries with a tuned prompt, and the comparison models got one try.
+Right now, Lumen Plus costs twenty dollars a month.
+So check your plan, check that one setting, and treat any single study as a signal, not a verdict.

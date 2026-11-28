@@ -1,0 +1,17 @@
+# facts.md (EXAMPLE of the shape the dry runs used; your layout may differ)
+
+Written by `explainer-scriptwriter`, one per script version (`script\vN\facts.md`). It is the writer's own unverified self-report; reviewers check it against the sources.
+
+Maps every factual spoken line, on-screen text and caption to its ledger claim ID, at sentence level for long scripts (`s06.2` = segment 6, sentence 2). Lines with no claim ID are labelled `gloss`, `framing`, `advice` or `process`.
+
+Assumptions (schema, length, narrator): <state them here>
+Comparison of script.txt and script.json: compared by reading, not mechanically verified.
+
+| line | spoken or on-screen text | claim ID | use (fact / qualified / interpretation) | qualifier written in the line |
+|---|---|---|---|---|
+| s01.1 | Example sentence making a sourced claim. | C-001 | qualified | "per <source>, <date>" |
+| s01.2 | Example plain-words explanation of a term. | | gloss | |
+| s02.1 | Example advice line. | | advice | |
+| s02.onscreen | Example caption. | C-002 | fact | |
+
+Ledger corrections applied (from the evidence report): none / list each.

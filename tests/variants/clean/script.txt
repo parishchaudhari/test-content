@@ -1,0 +1,9 @@
+Does your AI chatbot train on your chats? It depends on your plan, and on one setting.
+Lumen's help page, updated in March 2026, says that on Free and Plus, chats may be used to improve the model unless you switch off a setting called Improve Lumen.
+On Team and Enterprise, the same page says chats aren't used for training by default.
+Temporary chats aren't used for training on any plan, according to that page.
+Deleted chats are removed from Lumen's systems within thirty days, unless Lumen has to keep them for legal or security reasons.
+A study you may have seen. It's a preprint, so it hasn't been peer reviewed yet. Researchers had two hundred and twelve students at one university write an essay, with or without an AI drafting most of it.
+A week later, the students who'd had AI help recalled about eighteen percent fewer key points of their own essay.
+The authors themselves say that doesn't show AI harms memory in general. It's one task, one week.
+So check your plan, check that one setting, and treat one small study as a signal, not a verdict.

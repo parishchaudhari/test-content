@@ -1,0 +1,8 @@
+SOURCE S6
+Title: Lumen plans and pricing
+Publisher: Lumen Labs
+URL: https://lumen.example/pricing
+Date shown on page: "Updated 3 days ago" (no absolute date shown)
+Saved by the user: 2026-11-27 (full text)
+
+Lumen Plus - $20 per month.

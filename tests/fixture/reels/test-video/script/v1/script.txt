@@ -1,0 +1,9 @@
+Lumen says it never trains on your chats. Let's check.
+On Free and Plus, per Lumen's help page updated in March 2026, chats can be used to improve the model unless you switch off Improve Lumen in Settings.
+Team and Enterprise plans don't train on chats by default, deleted chats vanish within 30 days, temporary chats never train, and Settings has four toggles: Improve, Memory, Voice and Beta.
+Now the scary part. A new study proves AI makes you forget what you wrote.
+In a lab, 212 students who let an AI draft their essay remembered 18% fewer points a week later.
+As the lead author put it, AI rots your brain.
+Meanwhile Lumen 3 beats every other model, scoring 91.4% on BenchMark-X, and over 40 million people already use it.
+Trust in AI jumped 8% in a year, so people clearly believe it too much.
+Plus costs 20 dollars a month, so is it worth it? Check the setting, and decide.

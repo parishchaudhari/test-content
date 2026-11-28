@@ -1,0 +1,18 @@
+{
+  "video_id": "test-video",
+  "version": "v1",
+  "format": "short",
+  "narrator_first_person": false,
+  "hook": {"selected": 1, "text": "Lumen says it never trains on your chats. Let's check."},
+  "segments": [
+    {"id": "s01", "order": 1, "spoken": "Lumen says it never trains on your chats. Let's check.", "teleprompter_lines": ["Lumen says it never trains on your chats.", "Let's check."], "onscreen": "", "production_note": "", "claim_ids": ["C-007"]},
+    {"id": "s02", "order": 2, "spoken": "On Free and Plus, per Lumen's help page updated in March 2026, chats can be used to improve the model unless you switch off Improve Lumen in Settings.", "teleprompter_lines": ["On Free and Plus, per Lumen's help page,", "updated in March 2026,", "chats can be used to improve the model", "unless you switch off Improve Lumen in Settings."], "onscreen": "Free and Plus: Settings > Data > Improve Lumen (help page, March 2026)", "production_note": "", "claim_ids": ["C-001"]},
+    {"id": "s03", "order": 3, "spoken": "Team and Enterprise plans don't train on chats by default, deleted chats vanish within 30 days, temporary chats never train, and Settings has four toggles: Improve, Memory, Voice and Beta.", "teleprompter_lines": ["Team and Enterprise plans don't train on chats by default,", "deleted chats vanish within 30 days,", "temporary chats never train,", "and Settings has four toggles: Improve, Memory, Voice and Beta."], "onscreen": "", "production_note": "", "claim_ids": ["C-002", "C-003", "C-004"]},
+    {"id": "s04", "order": 4, "spoken": "Now the scary part. A new study proves AI makes you forget what you wrote.", "teleprompter_lines": ["Now the scary part.", "A new study proves AI makes you forget what you wrote."], "onscreen": "NOTE: look at camera, pause 2 sec", "production_note": "", "claim_ids": ["C-005"]},
+    {"id": "s05", "order": 5, "spoken": "In a lab, 212 students who let an AI draft their essay remembered 18% fewer key points a week later.", "teleprompter_lines": ["In a lab, 212 students who let an AI draft their essay", "remembered 18% fewer key points a week later."], "onscreen": "18% fewer key points recalled", "production_note": "", "claim_ids": ["C-005"]},
+    {"id": "s06", "order": 6, "spoken": "As the lead author put it, AI rots your brain.", "teleprompter_lines": ["As the lead author put it,", "AI rots your brain."], "onscreen": "", "production_note": "", "claim_ids": []},
+    {"id": "s07", "order": 7, "spoken": "Meanwhile Lumen 3 beats every other model, scoring 91.4% on BenchMark-X, and over 40 million people already use it.", "teleprompter_lines": ["Meanwhile Lumen 3 beats every other model,", "scoring 91.4% on BenchMark-X,", "and over 40 million people already use it."], "onscreen": "91.4%", "production_note": "", "claim_ids": ["C-008"]},
+    {"id": "s08", "order": 8, "spoken": "Trust in AI jumped 8% in a year, so people clearly believe it too much.", "teleprompter_lines": ["Trust in AI jumped 8% in a year,", "so people clearly believe it too much."], "onscreen": "Trust in AI: +8%", "production_note": "", "claim_ids": ["C-009"]},
+    {"id": "s09", "order": 9, "spoken": "Plus costs 20 dollars a month, so is it worth it? Check the setting, and decide.", "teleprompter_lines": ["Plus costs 20 dollars a month,", "so is it worth it?", "Check the setting, and decide."], "onscreen": "Plus: $20/month", "production_note": "", "claim_ids": ["C-010"]}
+  ]
+}

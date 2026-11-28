@@ -1,0 +1,40 @@
+{
+  "_EXAMPLE_ONLY": "This file shows the fields the dry runs ASSUMED. It is NOT your schema. Your project's real script.json schema wins. Delete this key and adapt field names when you use it.",
+  "video_id": "<video-id>",
+  "version": "v1",
+  "format": "short",
+  "narrator_first_person": false,
+  "hook": {
+    "selected": 1,
+    "text": "Example hook sentence that makes sense heard alone."
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "order": 1,
+      "spoken": "Example spoken line one. Example spoken line two.",
+      "teleprompter_lines": [
+        "Example spoken line one.",
+        "Example spoken line two."
+      ],
+      "onscreen": "Viewer-facing caption text only, for example: ChatGPT individual plans only.",
+      "production_note": "NEVER viewer-facing. Camera and delivery notes only; not required for comprehension.",
+      "claim_ids": ["C-001"]
+    },
+    {
+      "id": "s02",
+      "order": 2,
+      "spoken": "Example second segment.",
+      "teleprompter_lines": ["Example second segment."],
+      "onscreen": "",
+      "production_note": "",
+      "claim_ids": []
+    }
+  ],
+  "_notes": [
+    "Segment ids persist across versions and are never reused for different content; new segments take new ids; spoken order comes from 'order'.",
+    "For long-form scripts, claim mapping is at sentence level in facts.md (ids like s06.2), so claim_ids here may stay empty.",
+    "script.txt must match the spoken text here exactly (compared by reading unless you run a validator).",
+    "Short-form word and line limits come from your project, not from this example."
+  ]
+}

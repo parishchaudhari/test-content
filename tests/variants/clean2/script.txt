@@ -1,0 +1,9 @@
+Does Lumen train on your chats? It depends on your plan, and on your settings.
+Lumen's help page, updated in March 2026, says that on Free and Plus, chats may be used to improve the model unless you switch off a setting called Improve Lumen.
+On Team and Enterprise, the same page says chats aren't used for training by default.
+And temporary chats aren't used for training on any plan, according to that page.
+That's the policy. Now, a different question people ask: does AI hurt memory?
+A study you may have seen is a preprint, so it hasn't been peer reviewed yet. Researchers had two hundred and twelve students at one university write an essay, with or without an AI drafting most of it.
+A week later, the students who'd had an AI draft recalled about eighteen percent fewer key points of their own essay.
+The authors themselves say that doesn't show AI harms memory in general. It's one task, one week.
+So check your plan, check your settings, and treat one study as a signal, not a verdict.

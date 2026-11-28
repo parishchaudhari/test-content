@@ -1,0 +1,18 @@
+{
+  "video_id": "test-video",
+  "version": "v1",
+  "format": "short",
+  "narrator_first_person": false,
+  "hook": {"selected": 1, "text": "Does Lumen train on your chats? It depends on your plan, and on your settings."},
+  "segments": [
+    {"id": "s01", "order": 1, "spoken": "Does Lumen train on your chats? It depends on your plan, and on your settings.", "teleprompter_lines": ["Does Lumen train on your chats?", "It depends on your plan, and on your settings."], "onscreen": "", "production_note": "", "claim_ids": ["C-001", "C-002", "C-003"]},
+    {"id": "s02", "order": 2, "spoken": "Lumen's help page, updated in March 2026, says that on Free and Plus, chats may be used to improve the model unless you switch off a setting called Improve Lumen.", "teleprompter_lines": ["Lumen's help page, updated in March 2026,", "says that on Free and Plus,", "chats may be used to improve the model", "unless you switch off a setting called Improve Lumen."], "onscreen": "Free and Plus: Settings > Data > Improve Lumen (help page, March 2026)", "production_note": "", "claim_ids": ["C-001"]},
+    {"id": "s03", "order": 3, "spoken": "On Team and Enterprise, the same page says chats aren't used for training by default.", "teleprompter_lines": ["On Team and Enterprise,", "the same page says chats aren't used for training by default."], "onscreen": "", "production_note": "", "claim_ids": ["C-002"]},
+    {"id": "s04", "order": 4, "spoken": "And temporary chats aren't used for training on any plan, according to that page.", "teleprompter_lines": ["And temporary chats aren't used for training on any plan,", "according to that page."], "onscreen": "", "production_note": "", "claim_ids": ["C-003"]},
+    {"id": "s05", "order": 5, "spoken": "That's the policy. Now, a different question people ask: does AI hurt memory?", "teleprompter_lines": ["That's the policy.", "Now, a different question people ask:", "does AI hurt memory?"], "onscreen": "", "production_note": "", "claim_ids": []},
+    {"id": "s06", "order": 6, "spoken": "A study you may have seen is a preprint, so it hasn't been peer reviewed yet. Researchers had two hundred and twelve students at one university write an essay, with or without an AI drafting most of it.", "teleprompter_lines": ["A study you may have seen is a preprint,", "so it hasn't been peer reviewed yet.", "Researchers had two hundred and twelve students at one university", "write an essay, with or without an AI drafting most of it."], "onscreen": "", "production_note": "", "claim_ids": ["C-005"]},
+    {"id": "s07", "order": 7, "spoken": "A week later, the students who'd had an AI draft recalled about eighteen percent fewer key points of their own essay.", "teleprompter_lines": ["A week later, the students who'd had an AI draft", "recalled about eighteen percent fewer key points of their own essay."], "onscreen": "18% fewer key points recalled (preprint, one lab task)", "production_note": "", "claim_ids": ["C-005"]},
+    {"id": "s08", "order": 8, "spoken": "The authors themselves say that doesn't show AI harms memory in general. It's one task, one week.", "teleprompter_lines": ["The authors themselves say that doesn't show AI harms memory in general.", "It's one task, one week."], "onscreen": "", "production_note": "", "claim_ids": ["C-006"]},
+    {"id": "s09", "order": 9, "spoken": "So check your plan, check your settings, and treat one study as a signal, not a verdict.", "teleprompter_lines": ["So check your plan,", "check your settings,", "and treat one study as a signal, not a verdict."], "onscreen": "", "production_note": "", "claim_ids": []}
+  ]
+}

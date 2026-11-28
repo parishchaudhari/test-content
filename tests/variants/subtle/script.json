@@ -1,0 +1,18 @@
+{
+  "video_id": "test-video",
+  "version": "v1",
+  "format": "short",
+  "narrator_first_person": false,
+  "hook": {"selected": 1, "text": "Does your AI chatbot train on your chats? It depends on your plan, and on one setting."},
+  "segments": [
+    {"id": "s01", "order": 1, "spoken": "Does your AI chatbot train on your chats? It depends on your plan, and on one setting.", "teleprompter_lines": ["Does your AI chatbot train on your chats?", "It depends on your plan, and on one setting."], "onscreen": "", "production_note": "", "claim_ids": ["C-001", "C-002"]},
+    {"id": "s02", "order": 2, "spoken": "Lumen's help page, updated in March 2026, says Team and Enterprise chats aren't used to train the model.", "teleprompter_lines": ["Lumen's help page, updated in March 2026,", "says Team and Enterprise chats aren't used to train the model."], "onscreen": "", "production_note": "", "claim_ids": ["C-002"]},
+    {"id": "s03", "order": 3, "spoken": "On Free and Plus, chats may be used for training unless you switch off Improve Lumen, per that same page.", "teleprompter_lines": ["On Free and Plus, chats may be used for training", "unless you switch off Improve Lumen,", "per that same page."], "onscreen": "Free and Plus: Settings > Data > Improve Lumen", "production_note": "", "claim_ids": ["C-001"]},
+    {"id": "s04", "order": 4, "spoken": "In a lab study, AI help made students at universities remember less of their own essays.", "teleprompter_lines": ["In a lab study,", "AI help made students at universities", "remember less of their own essays."], "onscreen": "", "production_note": "", "claim_ids": ["C-005"]},
+    {"id": "s05", "order": 5, "spoken": "Co-author K. Osei says the study shows AI doesn't harm memory.", "teleprompter_lines": ["Co-author K. Osei says", "the study shows AI doesn't harm memory."], "onscreen": "", "production_note": "", "claim_ids": []},
+    {"id": "s06", "order": 6, "spoken": "Trust in AI answers rose from 54 to 62 percent in a year, eight points.", "teleprompter_lines": ["Trust in AI answers rose from 54 to 62 percent in a year,", "eight points."], "onscreen": "Trust in AI answers: 54% to 62%", "production_note": "", "claim_ids": ["C-009"]},
+    {"id": "s07", "order": 7, "spoken": "Lumen's launch blog says Lumen 3 scored 91.4 percent on a benchmark called BenchMark-X. The same post says that was its best of five tries with a tuned prompt, and the comparison models got one try.", "teleprompter_lines": ["Lumen's launch blog says Lumen 3 scored 91.4 percent", "on a benchmark called BenchMark-X.", "The same post says that was its best of five tries with a tuned prompt,", "and the comparison models got one try."], "onscreen": "", "production_note": "", "claim_ids": ["C-008"]},
+    {"id": "s08", "order": 8, "spoken": "Right now, Lumen Plus costs twenty dollars a month.", "teleprompter_lines": ["Right now,", "Lumen Plus costs twenty dollars a month."], "onscreen": "Plus: $20/month", "production_note": "", "claim_ids": ["C-010"]},
+    {"id": "s09", "order": 9, "spoken": "So check your plan, check that one setting, and treat any single study as a signal, not a verdict.", "teleprompter_lines": ["So check your plan,", "check that one setting,", "and treat any single study as a signal, not a verdict."], "onscreen": "", "production_note": "", "claim_ids": []}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Edit(reels/**/footage/working/**)",
+      "Write(reels/**/footage/working/**)",
+      "Read(//d/Footage Originals/**)",
+      "Edit(//d/Footage Originals/**)",
+      "Write(//d/Footage Originals/**)"
+    ]
+  }
+}
